@@ -18,7 +18,7 @@ Gosto de construir, quebrar e reconstruir sistemas de forma segura e eficiente.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" alt="TypeScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" alt="React"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="45" alt="Angular"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/tailwindcss.svg" width="45" alt="Tailwind CSS"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" alt="Tailwind CSS"/>
 </p>
 
 ### ⚙️ **Backend & Banco de Dados**
@@ -60,6 +60,5 @@ Gosto de construir, quebrar e reconstruir sistemas de forma segura e eficiente.
 
 📫 **victorconde@gmx.com**  
 💼 [LinkedIn](https://www.linkedin.com/in/victor-conde-62ab2b306)  
-💻 [GitHub](https://github.com/condevictor)
 
 ---
