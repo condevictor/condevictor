@@ -18,7 +18,7 @@ Gosto de construir, quebrar e reconstruir sistemas de forma segura e eficiente.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="45" />
+  <img src="https://cdn.jsdelivr.net/npm/tailwindcss@4.1.14/index.min.css" width="45" />
 </p>
 
 ### ⚙️ **Backend & Banco de Dados**
