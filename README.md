@@ -6,6 +6,8 @@
   <img src="https://komarev.com/ghpvc/?username=condevictor&style=flat-square&color=00ff41&labelColor=0d1117&label=VISITORS" alt="profile views" />
 </div>
 
+<div align="center">
+
 ```text
 ██▒   █▓ ██▓ ▄████▄  ▄▄▄█████▓ ▒█████   ██▀███      ▄████▄   ▒█████   ███▄    █ ▓█████▄ ▓█████ 
 ▓██░   █▒▓██▒▒██▀ ▀█  ▓  ██▒ ▓▒▒██▒  ██▒▓██ ▒ ██▒   ▒██▀ ▀█  ▒██▒  ██▒ ██ ▀█   █ ▒██▀ ██▌▓█   ▀ 
@@ -18,6 +20,8 @@
       ░   ░  ░ ░                   ░ ░     ░        ░ ░          ░ ░           ░    ░       ░  ░
      ░       ░                                      ░                             ░
 ```
+
+</div>
 
 ```bash
 root@condevictor:~# whoami
@@ -137,8 +141,7 @@ hackthebox/    # 0xconde
 ## `> ./contact --init`
 
 ```diff
-+ email    : victorconde@gmx.com
-+ linkedin : https://www.linkedin.com/in/victor-conde-62ab2b306
++ linkedin : https://www.linkedin.com/in/victordconde
 + ctf      : hackerdna / tryhackme / hackthebox
 ```
 
