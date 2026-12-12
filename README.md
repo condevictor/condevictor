@@ -9,16 +9,16 @@
 <div align="center">
 
 ```text
-██▒   █▓ ██▓ ▄████▄  ▄▄▄█████▓ ▒█████   ██▀███      ▄████▄   ▒█████   ███▄    █ ▓█████▄ ▓█████ 
-▓██░   █▒▓██▒▒██▀ ▀█  ▓  ██▒ ▓▒▒██▒  ██▒▓██ ▒ ██▒   ▒██▀ ▀█  ▒██▒  ██▒ ██ ▀█   █ ▒██▀ ██▌▓█   ▀ 
- ▓██  █▒░▒██▒▒▓█    ▄ ▒ ▓██░ ▒░▒██░  ██▒▓██ ░▄█ ▒   ▒▓█    ▄ ▒██░  ██▒▓██  ▀█ ██▒░██   █▌▒███   
-  ▒██ █░░░██░▒▓▓▄ ▄██▒░ ▓██▓ ░ ▒██   ██░▒██▀▀█▄     ▒▓▓▄ ▄██▒▒██   ██░▓██▒  ▐▌██▒░▓█▄   ▌▒▓█  ▄ 
-   ▒▀█░  ░██░▒ ▓███▀ ░  ▒██▒ ░ ░ ████▓▒░░██▓ ▒██▒   ▒ ▓███▀ ░░ ████▓▒░▒██░   ▓██░░▒████▓ ░▒████▒
-   ░ ▐░  ░▓  ░ ░▒ ▒  ░  ▒ ░░   ░ ▒░▒░▒░ ░ ▒▓ ░▒▓░   ░ ░▒ ▒  ░░ ▒░▒░▒░ ░ ▒░   ▒ ▒  ▒▒▓  ▒ ░░ ▒░ ░
-   ░ ░░   ▒ ░  ░  ▒       ░      ░ ▒ ▒░   ░▒ ░ ▒░     ░  ▒     ░ ▒ ▒░ ░ ░░   ░ ▒░ ░ ▒  ▒  ░ ░  ░
-     ░░   ▒ ░░          ░      ░ ░ ░ ▒    ░░   ░    ░        ░ ░ ░ ▒     ░   ░ ░  ░ ░  ░    ░   
-      ░   ░  ░ ░                   ░ ░     ░        ░ ░          ░ ░           ░    ░       ░  ░
-     ░       ░                                      ░                             ░
+               ██▒   █▓ ██▓ ▄████▄  ▄▄▄█████▓ ▒█████   ██▀███      ▄████▄   ▒█████   ███▄    █ ▓█████▄ ▓█████ 
+                ▓██░   █▒▓██▒▒██▀ ▀█  ▓  ██▒ ▓▒▒██▒  ██▒▓██ ▒ ██▒   ▒██▀ ▀█  ▒██▒  ██▒ ██ ▀█   █ ▒██▀ ██▌▓█   ▀ 
+                 ▓██  █▒░▒██▒▒▓█    ▄ ▒ ▓██░ ▒░▒██░  ██▒▓██ ░▄█ ▒   ▒▓█    ▄ ▒██░  ██▒▓██  ▀█ ██▒░██   █▌▒███   
+                  ▒██ █░░░██░▒▓▓▄ ▄██▒░ ▓██▓ ░ ▒██   ██░▒██▀▀█▄     ▒▓▓▄ ▄██▒▒██   ██░▓██▒  ▐▌██▒░▓█▄   ▌▒▓█  ▄ 
+                   ▒▀█░  ░██░▒ ▓███▀ ░  ▒██▒ ░ ░ ████▓▒░░██▓ ▒██▒   ▒ ▓███▀ ░░ ████▓▒░▒██░   ▓██░░▒████▓ ░▒████▒
+                   ░ ▐░  ░▓  ░ ░▒ ▒  ░  ▒ ░░   ░ ▒░▒░▒░ ░ ▒▓ ░▒▓░   ░ ░▒ ▒  ░░ ▒░▒░▒░ ░ ▒░   ▒ ▒  ▒▒▓  ▒ ░░ ▒░ ░
+                   ░ ░░   ▒ ░  ░  ▒       ░      ░ ▒ ▒░   ░▒ ░ ▒░     ░  ▒     ░ ▒ ▒░ ░ ░░   ░ ▒░ ░ ▒  ▒  ░ ░  ░
+                     ░░   ▒ ░░          ░      ░ ░ ░ ▒    ░░   ░    ░        ░ ░ ░ ▒     ░   ░ ░  ░ ░  ░    ░   
+                      ░   ░  ░ ░                   ░ ░     ░        ░ ░          ░ ░           ░    ░       ░  ░
+                     ░       ░                                      ░                             ░
 ```
 
 </div>
@@ -32,9 +32,8 @@ root@condevictor:~# whoami
 root@condevictor:~# cat /etc/profile.d/condevictor.sh
 
 # estudante de SI no CIn/UFPE
-# entusiasta de cibersegurança, arquitetura de sistemas e web
-# gosto de entender como as coisas funcionam por baixo dos panos
-# construo, quebro e reconstruo sistemas de forma segura
+# entusiasta de cibersegurança, redes de computadores e web
+# gosto muito de segurança ofensiva no geral
 
 root@condevictor:~# ls ~/ctf-platforms/
 hackerdna/     # Top 10 BR
@@ -96,10 +95,6 @@ hackthebox/    # 0xconde
 ---
 
 ## `> ./offsec --arsenal`
-
-<p align="center">
-  <code style="color:#00ff41">[+] Inicializando toolkit ofensivo...</code>
-</p>
 
 <p align="center">
   <b>[ WEB & NETWORK ]</b><br/>
