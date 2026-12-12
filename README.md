@@ -127,9 +127,6 @@ hackthebox/    # 0xconde
   <img height="160em" src="https://github-readme-streak-stats.herokuapp.com?user=condevictor&theme=tokyonight&hide_border=false&date_format=j%20M%5B%20Y%5D&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=condevictor&layout=compact&theme=tokyonight&langs_count=8&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" height="150em" alt="langs" />
-</p>
 
 ---
 
