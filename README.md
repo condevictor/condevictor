@@ -110,18 +110,6 @@ hackthebox/    # 0xconde
   <img height="160em" src="https://github-readme-streak-stats.herokuapp.com?user=condevictor&theme=tokyonight&hide_border=false&date_format=j%20M%5B%20Y%5D&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="streak" />
 </p>
 
-
----
-
-## `> ./contact --init`
-
-```diff
-+ linkedin : https://www.linkedin.com/in/victordconde
-+ ctf      : hackerdna / tryhackme / hackthebox
-```
-
----
-
 <p align="center">
   <code>// stay curious. break things. rebuild them safer.</code>
 </p>
