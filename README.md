@@ -121,16 +121,6 @@ hackthebox/    # 0xconde
 
 ---
 
-## `> ./contact --init`
-
-```diff
-+ email    : victorconde@gmx.com
-+ linkedin : https://www.linkedin.com/in/victor-conde-62ab2b306
-+ ctf      : hackerdna / tryhackme / hackthebox
-```
-
----
-
 <p align="center">
   <code>// stay curious. break things. rebuild them safer.</code>
 </p>
