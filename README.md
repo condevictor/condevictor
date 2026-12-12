@@ -9,7 +9,7 @@
 ```bash
 root@condevictor:~# whoami
 [ Sistemas de Informação @ CIn/UFPE ]
-[ Membro LSEC — Liga de Segurança Cibernética ]
+[ Diretor da LSEC — Liga de Segurança Cibernética da UFPE ]
 [ Segurança Ofensiva · CTF Player · Dev ]
 
 root@condevictor:~# cat /etc/profile.d/condevictor.sh
